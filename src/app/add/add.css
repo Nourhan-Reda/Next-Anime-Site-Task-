@@ -1,0 +1,203 @@
+/* page.module.css */
+
+.anime-page {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #4a148c 0%, #c2185b 50%, #d32f2f 100%);
+    overflow-x: hidden;
+    position: relative;
+}
+
+.bg-orb {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(60px);
+    opacity: 0.2;
+    animation: pulse 3s ease-in-out infinite;
+}
+
+.orb1 {
+    top: 40px;
+    left: 40px;
+    width: 80px;
+    height: 80px;
+    background: #ec407a;
+}
+
+.orb2 {
+    top: 160px;
+    right: 80px;
+    width: 128px;
+    height: 128px;
+    background: #ab47bc;
+    animation-delay: 1s;
+}
+
+.orb3 {
+    bottom: 80px;
+    left: 25%;
+    width: 96px;
+    height: 96px;
+    background: #42a5f5;
+    animation-delay: 2s;
+}
+
+@keyframes pulse {
+
+    0%,
+    100% {
+        transform: scale(1);
+        opacity: 0.2;
+    }
+
+    50% {
+        transform: scale(1.2);
+        opacity: 0.3;
+    }
+}
+
+.form-container {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(20px);
+    border: 2px solid rgba(244, 143, 177, 0.3);
+    border-radius: 30px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    position: relative;
+}
+
+.title-glow {
+    background: linear-gradient(90deg, #f8bbd0, #ce93d8, #90caf9);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-weight: bold;
+    position: relative;
+}
+
+.title-glow::before {
+    content: '';
+    position: absolute;
+    inset: -4px;
+    background: linear-gradient(90deg, #ec407a, #ab47bc);
+    border-radius: 10px;
+    filter: blur(10px);
+    opacity: 0.3;
+    z-index: -1;
+    animation: pulse 2s ease-in-out infinite;
+}
+
+.custom-input {
+    background: rgba(255, 255, 255, 0.2) !important;
+    border: 2px solid rgba(244, 143, 177, 0.5) !important;
+    border-radius: 15px !important;
+    color: white !important;
+    backdrop-filter: blur(10px);
+    padding-right: 50px !important;
+}
+
+.custom-input::placeholder {
+    color: rgba(248, 187, 208, 0.6);
+}
+
+.custom-input:focus {
+    background: rgba(255, 255, 255, 0.25) !important;
+    border-color: #f48fb1 !important;
+    box-shadow: 0 0 20px rgba(244, 143, 177, 0.5) !important;
+    color: white !important;
+}
+
+.input-icon {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 1.5rem;
+    pointer-events: none;
+}
+
+.input-icon-textarea {
+    position: absolute;
+    right: 15px;
+    top: 15px;
+    font-size: 1.5rem;
+    pointer-events: none;
+}
+
+.anime-btn {
+    background: linear-gradient(90deg, #ec407a, #ab47bc, #42a5f5) !important;
+    border: none !important;
+    border-radius: 15px !important;
+    font-weight: bold;
+    font-size: 1.1rem;
+    box-shadow: 0 5px 20px rgba(236, 64, 122, 0.4);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.anime-btn::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(255, 255, 255, 0);
+    transition: all 0.3s ease;
+}
+
+.anime-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 30px rgba(236, 64, 122, 0.6);
+}
+
+.anime-btn:hover::before {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.anime-btn:active {
+    transform: scale(0.95);
+}
+
+.success-alert {
+    background: linear-gradient(90deg, #66bb6a, #26a69a);
+    border: 2px solid #81c784;
+    border-radius: 15px;
+    font-weight: bold;
+    animation: pulse 1.5s ease-in-out infinite;
+}
+
+.floating-star {
+    position: absolute;
+    font-size: 2.5rem;
+    animation: bounce 2s ease-in-out infinite;
+}
+
+.star-top {
+    top: -12px;
+    right: -12px;
+}
+
+.star-bottom {
+    bottom: -12px;
+    left: -12px;
+    animation-delay: 0.5s;
+}
+
+@keyframes bounce {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+.subtitle {
+    color: #f8bbd0;
+}
+
+.anime-label {
+    color: #f8bbd0;
+    font-weight: bold;
+    letter-spacing: 1px;
+}

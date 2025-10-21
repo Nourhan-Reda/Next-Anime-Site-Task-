@@ -1,95 +1,64 @@
-import Image from "next/image";
-import styles from "./page.module.css";
+
+import Link from "next/link";
+import "./home.css";
+
+
+export const dynamic = "force-static";  
 
 export default function Home() {
   return (
-    <div className={styles.page}>
-      <main className={styles.main}>
-        <Image
-          className={styles.logo}
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol>
-          <li>
-            Get started by editing <code>src/app/page.js</code>.
-          </li>
-          <li>Save and see your changes instantly.</li>
-        </ol>
+    <div className="home-container">
+      <div className="home-content">
+        <section className="hero-section">
+          <h1 className="hero-title">Welcome to Anime World</h1>
+          <p className="hero-subtitle">Discover the best anime movies and series</p>
+        </section>
 
-        <div className={styles.ctas}>
-          <a
-            className={styles.primary}
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className={styles.logo}
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-            className={styles.secondary}
-          >
-            Read our docs
-          </a>
-        </div>
-      </main>
-      <footer className={styles.footer}>
-        <a
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
+        <section className="categories-section">
+          <div className="category-card">
+            <Link href="/movies" className="category-link">
+              <div className="category-icon">🎬</div>
+              <h2 className="category-title">Anime Movies</h2>
+              <p className="category-description">
+                Explore our collection of amazing anime movies
+              </p>
+              <span className="category-button">Browse Movies</span>
+            </Link>
+          </div>
+
+          <div className="category-card">
+            <Link href="/series" className="category-link">
+              <div className="category-icon">📺</div>
+              <h2 className="category-title">Anime Series</h2>
+              <p className="category-description">
+                Watch your favorite anime series and shows
+              </p>
+              <span className="category-button">Browse Series</span>
+            </Link>
+          </div>
+        </section>
+
+        <section className="features-section">
+          <h2 className="features-title">Why Choose Us?</h2>
+          <div className="features-grid">
+            <div className="feature-item">
+              <div className="feature-icon">🔥</div>
+              <h3 className="feature-heading">Latest Updates</h3>
+              <p className="feature-text">Stay up to date with the newest anime releases</p>
+            </div>
+            <div className="feature-item">
+              <div className="feature-icon">💎</div>
+              <h3 className="feature-heading">High Quality</h3>
+              <p className="feature-text">Enjoy anime in the best quality available</p>
+            </div>
+            <div className="feature-item">
+              <div className="feature-icon">🎯</div>
+              <h3 className="feature-heading">Easy Discovery</h3>
+              <p className="feature-text">Find your next favorite anime easily</p>
+            </div>
+          </div>
+        </section>
+      </div>
     </div>
   );
 }
